@@ -1,0 +1,2 @@
+# VPN-Site-to-Site-Connection-Between-AWS-and-Azure
+This project focuses on building a secure site-to-site VPN tunnel that connects a Virtual Private Cloud (VPC) in AWS with a Virtual Network (VNet) in Microsoft Azure. By doing this, I establish a private communication channel between the two cloud providers, enabling seamless interaction between resources like virtual machines in both environments
